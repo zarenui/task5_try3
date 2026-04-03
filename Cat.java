@@ -10,4 +10,8 @@ public class Cat {
         this.sex = sex;
         this.poroda = poroda;
     }
+
+    public void setAge(int age){
+        this.age = age;
+    }
 }
