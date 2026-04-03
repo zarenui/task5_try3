@@ -1,6 +1,7 @@
 package task5_try3;
 
 import java.util.ArrayList;
+import java.util.HashMap;
 import java.util.Stack;
 
 class Main{
@@ -13,5 +14,6 @@ class Main{
         ArrayList<Integer> array = new ArrayList<>();
         array.add(c);
         Stack<Integer> stack = new Stack<>();
+        HashMap<Integer, String> map = new HashMap<>();
     }
 }
