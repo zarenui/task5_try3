@@ -1,5 +1,7 @@
 package task5_try3;
 
+import java.util.ArrayList;
+
 class Main{
     public static void main(String[] args) {
         System.out.print("Это добавлено в ветке main");
@@ -7,5 +9,7 @@ class Main{
         int b = 10;
         int c = a+b;
         System.out.println(c);
+        ArrayList<Integer> array = new ArrayList<>();
+        array.add(c)
     }
 }
