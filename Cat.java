@@ -4,4 +4,10 @@ public class Cat {
     private int age;
     private boolean sex;
     private String poroda;
+
+    public Cat(int age, boolean sex, String poroda){
+        this.age = age;
+        this.sex = sex;
+        this.poroda = poroda;
+    }
 }
