@@ -1,6 +1,7 @@
 package task5_try3;
 
 import java.util.ArrayList;
+import java.util.Stack;
 
 class Main{
     public static void main(String[] args) {
@@ -10,6 +11,7 @@ class Main{
         int c = a+b;
         System.out.println(c);
         ArrayList<Integer> array = new ArrayList<>();
-        array.add(c)
+        array.add(c);
+        Stack<Integer> stack = new Stack<>();
     }
 }
